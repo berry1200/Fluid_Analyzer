@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Tracker",
+  "description": "Patient fluid output monitoring app tracking urine and stoma fluids, 24h shift management, alert thresholds, and PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
